@@ -1,13 +1,126 @@
-<section>
-    <div>
-        <h2 class="text-[#3B82F6] text-lg font-bold ">Emmanuel Oluwafemi</h2>
-        <p class="text-[#2563EB] text-lg font-bold">Backend Developer</p>
+<section
+    id="home"
+    class="min-h-[calc(100vh-80px)]
+           flex flex-col md:flex-row
+           justify-between items-center
+           gap-12
+           px-6 md:px-12 lg:px-20
+           py-16
+           bg-[#020617]"
+>
+
+    <!-- Hero Details -->
+    <div class="w-full md:w-1/2">
+
+        <div class="flex flex-col items-start gap-6">
+
+            <!-- Heading -->
+            <h1 class="text-4xl md:text-5xl lg:text-6xl
+                       font-bold leading-tight
+                       text-[#F8FAFC]">
+
+                Building <br>
+
+                <span
+                    class="bg-gradient-to-r
+                           from-[#7C3AED] to-[#3B82F6]
+                           bg-clip-text text-transparent"
+                >
+                    Scalable & Secure
+                </span>
+
+                <br>
+
+                Backend Solutions
+
+            </h1>
+
+
+            <!-- Description -->
+            <p class="max-w-2xl
+                      text-[#CBD5E1]
+                      text-base md:text-lg
+                      leading-7
+                      font-medium">
+
+                A passionate Backend Developer with expertise in
+                Node.js, Express, MongoDB and modern backend
+                technologies. I build robust APIs and scalable
+                systems for the web.
+
+            </p>
+
+
+            <!-- Buttons -->
+            <div class="flex flex-wrap gap-4 pt-3">
+
+                <a
+                    href="#projects"
+                    class="flex items-center gap-2
+                           bg-gradient-to-r
+                           from-[#7C3AED] to-[#3B82F6]
+                           hover:from-[#6D28D9]
+                           hover:to-[#2563EB]
+                           text-white
+                           font-semibold
+                           px-7 py-3
+                           rounded-lg
+                           transition duration-300
+                           shadow-lg shadow-[#7C3AED]/20"
+                >
+                    View My Work
+                </a>
+
+
+                <a
+                    href="#contact"
+                    class="flex items-center gap-2
+                           border border-[#7C3AED]
+                           text-[#F8FAFC]
+                           hover:bg-[#7C3AED]
+                           font-semibold
+                           px-7 py-3
+                           rounded-lg
+                           transition duration-300"
+                >
+                    Get In Touch
+                </a>
+
+            </div>
+
+        </div>
+
     </div>
 
-    <div>
-        <p class="text-slate-300 text-md font-semibold">
-            I build scalabe, secure and relaible web applications with Node.js, Express and MongoDB.
-            Turning ideas into powerful didgital solutions.
-        </p>
+
+    <!-- Hero Image -->
+    <div
+        class="w-full md:w-1/2
+               flex justify-center md:justify-end
+               relative"
+    >
+
+        <div class="relative">
+
+            <!-- Purple/Blue glow -->
+            <div
+                class="absolute inset-0
+                       bg-[#7C3AED]/20
+                       blur-3xl
+                       rounded-full"
+            ></div>
+
+            <img
+                src="/images/hero img.png"
+                alt="Emmanuel Oluwafemi"
+                class="relative
+                       w-[280px] md:w-[380px] lg:w-[450px]
+                       h-auto
+                       object-contain"
+            >
+
+        </div>
+
     </div>
+
 </section>
